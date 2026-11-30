@@ -1,0 +1,25 @@
+GUILD GLORY - FLAT RAILWAY DEPLOYMENT
+
+This ZIP intentionally has NO subfolders. Upload every file inside this ZIP
+into the ROOT of one GitHub repository (do not upload the ZIP itself).
+
+Required files include main.py, railway_start.py, requirements.txt,
+Procfile, railway.toml, and the four HTML pages: login.html, dashboard.html,
+index.html, admin.html.
+
+Railway:
+1. Create a GitHub repository.
+2. On GitHub mobile, open the repository and choose Add file > Upload files.
+3. Select all extracted files from this ZIP (multi-select if supported).
+4. Commit the files to the repository root.
+5. In Railway choose New Project > Deploy from GitHub Repo.
+6. Add variable ADMIN_PASSWORD with a strong password.
+7. Deploy; the Procfile starts `python railway_start.py`.
+8. Generate a public domain in Railway Networking.
+
+Runtime-created data folders (such as teams/) are created automatically.
+The original uploaded ZIP did not contain original templates/assets. These are
+basic replacement HTML pages, not a reconstruction of missing original pages.
+Persistent storage should be mounted for account/team JSON data if it must
+survive redeploys. Confirm that the game service's external connections are
+permitted by the hosting provider.
